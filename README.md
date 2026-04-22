@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**MylateSplash766/MylateSplash766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **MylateSplash766**, a principal engineer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌟 Open source enthusiast
+- 🌱 Always learning new things
+- 📚 Reading the source is the best documentation
+
+## Tech
+
+`Node.js` `Express` `Nuxt` `JavaScript` `Neovim` `Laravel`
+
+---
+
+_Music while coding._
